@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+
+# Jupyter/VS Code
+.ipynb_checkpoints/
+.vscode/
+
+# Data & models
+*.h5
+*.pkl
+*.pt
+*.ckpt
+*.onnx
+*.joblib
+*.weights
+*.model
+*.csv
+*.tsv
+*.json
+*.log
+
+# Cache
+*.cache/
+*.DS_Store
+
+OTHERS/
+Emotion_detection_model/
